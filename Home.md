@@ -2,7 +2,7 @@
 
 Project 'Karly'의 Wiki guide입니다.
 
----
+<br />
 
 ## 📄 목차
 
@@ -12,7 +12,7 @@ Project 'Karly'의 Wiki guide입니다.
 
 3. [중간 점검 피드백](https://github.com/FRONTENDSCHOOL8/Karly/wiki/24.01.09.-중간-점검)
 
----
+<br />
 
 ## 🔍 기타 참고 자료
 
